@@ -1,0 +1,39 @@
+# Large datasets and generated artifacts
+data/*
+!data/.gitkeep
+!data/README.md
+outputs/*
+!outputs/.gitkeep
+!outputs/README.md
+*.log
+
+# Local runtime directories outside the repo root are not tracked by Git,
+# but keeping these names here documents expected transient paths.
+jamendo_audio_low/
+jamendo_audio_low_extracted/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Virtual environments and local config
+.env
+.env.example
+.venv/
+venv/
+venv_gpu/
+env/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
