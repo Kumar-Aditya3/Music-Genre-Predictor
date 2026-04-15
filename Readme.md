@@ -1,6 +1,6 @@
-# 🎵 Music Genre Classification using Deep Learning
+# Music Genre Classification using Deep Learning
 
-## 📌 Project Overview
+## Project Overview
 
 This project automatically classifies music tracks into different genres using a Deep Learning model. Audio files are processed to extract Mel Spectrogram images, which are then used to fine-tune a MobileNetV2 CNN. Results are served through an animated web interface.
 
@@ -10,7 +10,7 @@ This project automatically classifies music tracks into different genres using a
 
 ---
 
-## 🚀 Features
+## Features
 
 - Automatic music genre prediction from MP3/WAV/OGG/FLAC files
 - Mel Spectrogram feature extraction with z-score normalization
@@ -27,7 +27,7 @@ This project automatically classifies music tracks into different genres using a
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Python 3.10+**
 - **TensorFlow / Keras** — Model training and inference
@@ -40,7 +40,7 @@ This project automatically classifies music tracks into different genres using a
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 ### 1. Install dependencies
 ```bash
@@ -75,7 +75,7 @@ Open `http://localhost:5000` in your browser.
 
 ---
 
-## 📊 Pipeline Stages
+## Pipeline Stages
 
 | Stage | Script | Output |
 |---|---|---|
@@ -87,7 +87,7 @@ Open `http://localhost:5000` in your browser.
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 Every module has a dedicated explanation file in `docs/` covering:
 1. **Code Walkthrough** — what each function does and why
@@ -95,10 +95,3 @@ Every module has a dedicated explanation file in `docs/` covering:
 
 Start with [`docs/train.md`](docs/train.md) for transfer learning theory.
 
----
-
-## 👨‍💻 Author
-
-**Vishal Prajapati and Kumar Aditya**
-
-Data Science | Artificial Intelligence | Machine Learning
